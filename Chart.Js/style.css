@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  font-family: 'Courier New', monospace;
+  background: #0a0a0f;
+  color: #00ffff;
+}
+
+h1 {
+  text-align: center;
+  padding: 20px;
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.card {
+  background: rgba(20, 20, 40, 0.9);
+  border: 1px solid #00ffff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 400px;
+  box-shadow: 0 0 20px #00ffff33, 0 0 40px #ff00ff22 inset;
+}
+
+canvas {
+  width: 100% !important;
+  height: 300px !important;
+}
